@@ -1,24 +1,20 @@
-# Nguyen Ngoc Sau – Portfolio (Full-time roles)
-
-Portfolio for full-time roles: Performance Marketing Manager, Growth Marketing Manager, Performance Marketing Operations Manager (B2B SaaS, FDI and foreign companies).
+# Nguyen Ngoc Sau – Portfolio
 
 Live site: https://saunguyen19.github.io
 
+One site, two portfolios: one for full-time roles and one for freelance and remote clients. Each has its own content, and each comes in English and Vietnamese.
+
 | Audience | Link |
 |---|---|
-| Recruiters and hiring managers, English | https://saunguyen19.github.io/?lang=en |
-| Recruiters and hiring managers, Vietnamese | https://saunguyen19.github.io/?lang=vi |
+| Full-time roles, English | https://saunguyen19.github.io/?lang=en |
+| Full-time roles, Vietnamese | https://saunguyen19.github.io/?lang=vi |
+| Freelance and remote clients, English | https://saunguyen19.github.io/?view=freelance&lang=en |
+| Freelance and remote clients, Vietnamese | https://saunguyen19.github.io/?view=freelance&lang=vi |
 
-The page has an EN / VI switch, so either link can be changed to the other language on the page.
+**Full-time:** target roles (Performance / Growth Marketing Manager, Performance Marketing Operations Manager), management scope, how I run a marketing department, team building at Hy An.
 
-Freelance and remote clients: see the separate freelance portfolio at https://saunguyen19.github.io/freelance/
-Old links ending in `?view=freelance` open the freelance portfolio automatically.
+**Freelance:** services and packages, how a project runs, working arrangements, case studies focused on results.
 
-## Files
+The EN / VI switch on the page changes the language and keeps the visitor in the same version (full-time or freelance).
 
-- `index.html` – the whole site in one file: content, images and logos are embedded.
-- `.nojekyll` – tells GitHub Pages to serve the files as they are.
-
-## Publish
-
-Repository name: `saunguyen19.github.io` · Settings → Pages → Deploy from a branch → `main` / root.
+Single-page site: all content, images and logos are embedded in `index.html`.
